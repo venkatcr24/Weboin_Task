@@ -1,0 +1,10 @@
+.custom-navbar {
+  background: rgba(0,0,0,0.8);
+  transition: 0.4s;
+  padding: 18px 0;
+}
+
+.custom-navbar.scrolled {
+  background: black;
+  padding: 10px 0;
+}

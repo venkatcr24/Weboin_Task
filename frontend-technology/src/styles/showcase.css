@@ -1,0 +1,28 @@
+.showcase {
+  min-height: 100vh;
+  position: relative;
+  background:url("/img/showcase-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  inset:0;
+  background: rgba(0,0,0,0.5);
+}
+
+.showcase-content {
+  position: relative;
+  z-index: 2;
+}
+
+.showcase h1 {
+  font-size: 4rem;
+}
+
+@media(max-width:768px) {
+  .showcase h1 {
+    font-size: 2.5rem;
+  }
+}
